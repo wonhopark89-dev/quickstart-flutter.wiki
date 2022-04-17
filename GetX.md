@@ -36,3 +36,14 @@ Navigator.of(context).pop();
 ```
 Get.back();
 ```
+---
+이전 History 를 모두 지우고 이동 (뒤로가기 생기지 않음)
+```
+Navigator.of(context).pushAndRemoveUntil(
+  MaterialPageRoute(builder: (_)=> Home()),
+    (route) => false);
+```
+
+```
+Get.offAll(Home());
+```
