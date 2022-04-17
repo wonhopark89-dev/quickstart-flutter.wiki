@@ -15,6 +15,15 @@ https://pub.dev/packages/get
 - 종속성 관리
 
 ---
+기본세팅
 ```
 void main() => runApp(GetMaterialApp(home: Home()));
+```
+---
+라우트
+```
+Navigator.of(context).push(MaterialPageRoute(builder: (_) => FirstPage()));
+```
+```
+Get.to(FirstPage());
 ```
