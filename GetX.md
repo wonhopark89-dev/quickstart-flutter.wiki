@@ -20,10 +20,19 @@ https://pub.dev/packages/get
 void main() => runApp(GetMaterialApp(home: Home()));
 ```
 ---
-라우트
+라우트 이동
 ```
 Navigator.of(context).push(MaterialPageRoute(builder: (_) => FirstPage()));
 ```
+
 ```
 Get.to(FirstPage());
+```
+---
+```
+Navigator.of(context).pop();
+```
+
+```
+Get.back();
 ```
